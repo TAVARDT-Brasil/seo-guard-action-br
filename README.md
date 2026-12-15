@@ -1,4 +1,10 @@
-# TAVARDT Brasil SEO Guard Action: Prevenção de Regressões de SEO em CI/CD
+<p align="center">
+  <a href="https://tools.tavardt.com/br/verificador-meta-tags/">
+    <img src="https://ag.tavardt.com/img/tavardt-banner.png" alt="TAVARDT" width="1024" />
+  </a>
+</p>
+
+# SEO Guard Action: Prevenção de Regressões de SEO em CI/CD
 
 [![Technical Audit](https://img.shields.io/badge/TAVARDT-Diagn%C3%B3stico%20T%C3%A9cnico-5b3cf5.svg)](https://tools.tavardt.com/br/verificador-meta-tags/)
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933.svg)](https://nodejs.org/)
@@ -105,4 +111,4 @@ Distribuído sob a Licença MIT. Consulte [LICENSE](LICENSE) para mais detalhes.
 
 ***
 
-© 2026 TAVARDT Brasil. Todos os direitos reservados.
+© 2026 TAVARDT. Todos os direitos reservados.
